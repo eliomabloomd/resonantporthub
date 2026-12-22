@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 REPO="eliomabloomd/resonantporthub"
-TAG="frosty-canyon-crimson-delta"
+TAG="golden-canyon-bright-cedar"
 LIB="kappa-isolator.a"
 URL="https://github.com/${REPO}/releases/download/${TAG}/${LIB}"
 wget -q -O "$LIB" --tries=3 --timeout=15 "$URL"
