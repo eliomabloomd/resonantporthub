@@ -16,12 +16,6 @@ void reverse_digits() {
     (void)reversed;
 }
 
-void double_value() {
-    int x = 21;
-    int doubled = x * 2;
-    (void)doubled;
-}
-
 void swap_values() {
     int a = 5, b = 11;
     int tmp = a;

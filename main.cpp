@@ -9,7 +9,6 @@ extern "C" void bright_meadow();
 static void run_ops() {
     is_even();
     reverse_digits();
-    double_value();
     swap_values();
     evolve_rule_thirty();
     count_three_sum_zero();
