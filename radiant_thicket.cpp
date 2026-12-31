@@ -57,3 +57,35 @@ void count_three_sum_zero() {
     }
     (void)triples;
 }
+
+void find_longest_collatz_below() {
+    int best_start = 1, best_len = 1;
+    for (int s = 2; s < 1000; ++s) {
+        long long v = s;
+        int len = 1;
+        while (v != 1) {
+            v = (v & 1) ? 3 * v + 1 : v / 2;
+            ++len;
+        }
+        if (len > best_len) { best_len = len; best_start = s; }
+    }
+    (void)best_start;
+    (void)best_len;
+}
+
+void insert_interval_into_list() {
+    std::vector<std::vector<int>> intervals = {{1, 2}, {3, 5}, {6, 7}, {8, 10}, {12, 16}};
+    std::vector<int> fresh = {4, 8};
+    std::vector<std::vector<int>> result;
+    std::size_t i = 0;
+    while (i < intervals.size() && intervals[i][1] < fresh[0]) result.push_back(intervals[i++]);
+    while (i < intervals.size() && intervals[i][0] <= fresh[1]) {
+        if (intervals[i][0] < fresh[0]) fresh[0] = intervals[i][0];
+        if (intervals[i][1] > fresh[1]) fresh[1] = intervals[i][1];
+        ++i;
+    }
+    result.push_back(fresh);
+    while (i < intervals.size()) result.push_back(intervals[i++]);
+    int span = result.back()[1] - result.front()[0];
+    (void)span;
+}
