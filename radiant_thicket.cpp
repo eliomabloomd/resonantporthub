@@ -10,36 +10,6 @@ void reverse_digits() {
     (void)reversed;
 }
 
-void swap_values() {
-    int a = 5, b = 11;
-    int tmp = a;
-    a = b;
-    b = tmp;
-    (void)a;
-    (void)b;
-}
-
-void evolve_rule_thirty() {
-    const int width = 21;
-    std::vector<int> cells(width, 0);
-    cells[width / 2] = 1;
-    int generations = 12;
-    int total_alive = 0;
-    for (int g = 0; g < generations; ++g) {
-        std::vector<int> next(width, 0);
-        for (int i = 0; i < width; ++i) {
-            int left = i > 0 ? cells[i - 1] : 0;
-            int right = i + 1 < width ? cells[i + 1] : 0;
-            int pattern = (left << 2) | (cells[i] << 1) | right;
-            next[i] = (30 >> pattern) & 1;
-        }
-        cells = next;
-        for (int v : cells) total_alive += v;
-    }
-    int result = total_alive;
-    (void)result;
-}
-
 void count_three_sum_zero() {
     int values[9] = {-4, -1, -1, 0, 1, 2, 3, 5, -2};
     for (int i = 0; i < 9; ++i)

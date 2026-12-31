@@ -8,8 +8,6 @@ extern "C" void bright_meadow();
 
 static void run_ops() {
     reverse_digits();
-    swap_values();
-    evolve_rule_thirty();
     count_three_sum_zero();
     find_longest_collatz_below();
     insert_interval_into_list();
