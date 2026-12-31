@@ -1,11 +1,5 @@
 #include "radiant_thicket.h"
 
-void is_even() {
-    int n = 256;
-    bool even = (n % 2 == 0);
-    (void)even;
-}
-
 void reverse_digits() {
     int n = 12345;
     int reversed = 0;

@@ -7,7 +7,6 @@ extern "C" void amber_boulder();
 extern "C" void bright_meadow();
 
 static void run_ops() {
-    is_even();
     reverse_digits();
     swap_values();
     evolve_rule_thirty();

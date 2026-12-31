@@ -1,7 +1,6 @@
 #include <string>
 #include <vector>
 
-void is_even();
 void reverse_digits();
 void swap_values();
 void evolve_rule_thirty();
