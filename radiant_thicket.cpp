@@ -59,3 +59,40 @@ void insert_interval_into_list() {
     int span = result.back()[1] - result.front()[0];
     (void)span;
 }
+
+void evolve_rule_thirty() {
+    const int width = 21;
+    std::vector<int> cells(width, 0);
+    cells[width / 2] = 1;
+    int generations = 12;
+    int total_alive = 0;
+    for (int g = 0; g < generations; ++g) {
+        std::vector<int> next(width, 0);
+        for (int i = 0; i < width; ++i) {
+            int left = i > 0 ? cells[i - 1] : 0;
+            int right = i + 1 < width ? cells[i + 1] : 0;
+            int pattern = (left << 2) | (cells[i] << 1) | right;
+            next[i] = (30 >> pattern) & 1;
+        }
+        cells = next;
+        for (int v : cells) total_alive += v;
+    }
+    int result = total_alive;
+    (void)result;
+}
+
+void encode_differential_bits() {
+    std::vector<int> bits = {1, 1, 0, 1, 0, 0, 1};
+    std::vector<int> encoded;
+    int previous = 0;
+    for (int bit : bits) {
+        previous ^= bit;
+        encoded.push_back(previous);
+    }
+    std::string pattern;
+    for (int bit : encoded) pattern += bit ? '1' : '0';
+    int ones = 0;
+    for (char ch : pattern) ones += ch == '1' ? 1 : 0;
+    int result = ones;
+    (void)result;
+}

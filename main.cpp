@@ -11,6 +11,8 @@ static void run_ops() {
     count_three_sum_zero();
     find_longest_collatz_below();
     insert_interval_into_list();
+    evolve_rule_thirty();
+    encode_differential_bits();
 }
 
 int main() {
